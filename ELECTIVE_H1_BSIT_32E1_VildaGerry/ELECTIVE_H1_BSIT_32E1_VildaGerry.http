@@ -1,0 +1,6 @@
+@ELECTIVE_H1_BSIT_32E1_VildaGerry_HostAddress = http://localhost:5049
+
+GET {{ELECTIVE_H1_BSIT_32E1_VildaGerry_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
